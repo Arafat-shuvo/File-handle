@@ -17,5 +17,5 @@ print(os.listdir('D:\\'))
 
 
 os.mkdir('D:\\file_handle')
-os
+os.remove("arafat.txt")
  
